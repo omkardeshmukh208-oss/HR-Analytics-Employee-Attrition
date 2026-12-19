@@ -136,5 +136,5 @@ This project demonstrates an end-to-end HR data analytics workflow, from raw dat
 **Omkar Anant Deshmukh**
 
 - GitHub: [omkardeshmukh208-oss](https://github.com/omkardeshmukh208-oss)
-- - LinkedIn: [Omkar Deshmukh](https://www.linkedin.com/in/omkar-deshmukh-b4381131b)
+- LinkedIn: [Omkar Deshmukh](https://www.linkedin.com/in/omkar-deshmukh-b4381131b)
 - Email: omkardeshmukh208@gmail.com
